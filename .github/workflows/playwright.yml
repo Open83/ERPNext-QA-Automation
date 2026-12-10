@@ -1,3 +1,6 @@
+# ARCHIVED: the ERPNext demo instance this suite targets (asif-erpnext-qa.m.frappe.cloud)
+# no longer exists, so runs of this workflow are expected to fail. Triggers are left
+# unchanged on purpose; there is no schedule. CI retries are 0 (see playwright.config.js).
 name: Playwright Tests
 
 on:

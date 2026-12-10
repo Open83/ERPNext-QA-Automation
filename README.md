@@ -1,3 +1,5 @@
+> **Archived:** the public ERPNext demo this suite tested is no longer available, so the suite can no longer run.
+
 # ERPNext QA Automation Framework
 
 Professional QA automation framework for ERPNext demonstrating modern testing practices, real UI automation, and architectural patterns.
